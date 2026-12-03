@@ -12,7 +12,7 @@ Live website: https://testorlabs.vercel.app
 
 - **Recovery assessment** — a multi-step assessment that collects only non-sensitive wallet metadata (wallet type, blockchain network, wallet software, optional public address) and non-sensitive facts about the recovery situation, then returns a feasibility report: Likely Feasible, Requires More Information, or Not Recommended.
 - **Automated feasibility analysis** — wallet compatibility, information completeness, scenario evaluation, computational complexity estimation, GPU resource estimation, and a feasibility decision, fully automated with no manual handling of recovery material.
-- **GPU-accelerated research** — TESTOR plans to leverage Lium.io GPU infrastructure for computational workloads, benchmarking, and accelerated recovery research, subject to infrastructure availability and access approval. This is a planned integration, not an active partnership, and no GPU model, speed, capacity, or availability is claimed.
+- **GPU-accelerated research** — TESTOR is evaluating GPU infrastructure providers for early development, to support computational workloads, benchmarking, and accelerated recovery research. No provider partnership is in place yet, and no GPU model, speed, capacity, or availability is claimed.
 - **Application dashboard** — assessments, recovery history, infrastructure status, and privacy status in one workspace.
 
 ## Privacy commitments
